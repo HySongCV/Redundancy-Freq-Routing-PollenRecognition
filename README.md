@@ -380,7 +380,7 @@ If you use this code, please cite our manuscript:
 @article{song2026redundancy,
   title={Redundancy-Aware Frequency and Routing Optimization for Efficient Fine-Grained Pollen Recognition},
   author={Song, Hongyu and Shi, Bao and Yang, Jingping and Zhang, XinRu and Xue, Yuan and Wang, Mengfei},
-  journal={The Visual Computer},
+  journal={Scientific Reports},
   year={2026},
   note={Manuscript under review}
 }
